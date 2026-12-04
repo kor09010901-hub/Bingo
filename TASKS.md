@@ -5,7 +5,7 @@
 
 
 ## 📋 まだやってない（放置してるもの）
-- [ ] LINE通知の準備（docs/line-notify-setup.md の1〜3）
+- [ ] スマホ通知の準備（docs/notify-setup.md の1〜3）
 - [ ] 作業ブランチを main に取り込む（定期通知を動かすため）
 - [ ] Bingo で何を作るか決める
 - [ ] `.claude/settings.json` で読み取り系コマンドを自動許可にする（`/permissions` で自分で登録）
