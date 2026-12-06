@@ -1,0 +1,17 @@
+name: Task reminder
+
+# 日本時間 9〜21 時の毎時0分に実行（UTC 0〜12 時）。未完了があるときだけ通知する。
+on:
+  schedule:
+    - cron: '0 0-12 * * *'
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send unfinished tasks via ntfy
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 scripts/notify.py
