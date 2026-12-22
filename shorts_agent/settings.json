@@ -1,0 +1,11 @@
+{
+  "min_seconds": 15,
+  "max_seconds": 60,
+  "target_seconds": 40,
+  "max_clip_seconds": 8,
+  "max_hook_seconds": 3,
+  "max_telop_chars": 18,
+  "max_frames": 60,
+  "max_attempts": 3,
+  "whisper_model": "small"
+}
